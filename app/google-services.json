@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "739674497474",
+    "project_id": "budget-69729",
+    "storage_bucket": "budget-69729.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:739674497474:android:95515a8171d7bcbc57765b",
+        "android_client_info": {
+          "package_name": "com.example.surveyapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsp-eeoBqe_lafqQdXn-IOBHdnLC4bzVc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
